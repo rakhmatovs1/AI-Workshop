@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__qa-tools__get_container_logs",
+      "mcp__qa-tools__query_test_db"
+    ]
+  }
+}
